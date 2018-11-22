@@ -1,5 +1,7 @@
 ## Литература для самых начинающих
 
+Самодостаточные тексты практической направленности, которые можно использовать для самообучения.
+
 **N.Wirth. Compiler Construction**
 [URL](http://www.ethoberon.ethz.ch/WirthPubl/CBEAll.pdf)
 
