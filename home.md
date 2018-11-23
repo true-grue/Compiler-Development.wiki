@@ -30,6 +30,12 @@
 
 [**K. Cooper. L Torczon. Engineering a Compiler. Second Edition**](http://bank.engzenon.com/download/560e72f1-0a74-4507-8385-12aec0feb99b/Engineering_a_Compiler_2nd_edition_by_Cooper_and_Torczon.pdf)
 
+**R. Wilhelm and H. Seidl. Compiler Design: Syntactic and Semantic Analysis**
+**R. Wilhelm and H. Seidl. Compiler Design: Analysis and Transformation**
+**R. Wilhelm and H. Seidl. Compiler Design: Virtual Machines**
+
+**Compilers: Principles, Techniques, and Tools. 2nd Edition**
+
 ## Книги, представляющие собой оригинальные работы на русском языке
 
 **А. Ершов. Введение в теоретическое программирование (беседы о методе)**
