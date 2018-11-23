@@ -30,6 +30,8 @@
 
 [**K. Cooper. L Torczon. Engineering a Compiler. Second Edition**](http://bank.engzenon.com/download/560e72f1-0a74-4507-8385-12aec0feb99b/Engineering_a_Compiler_2nd_edition_by_Cooper_and_Torczon.pdf)
 
+**T. Mogensen. Introduction to Compiler Design (2017)**
+
 **R. Wilhelm and H. Seidl. Compiler Design: Syntactic and Semantic Analysis**
 
 **R. Wilhelm and H. Seidl. Compiler Design: Analysis and Transformation**
