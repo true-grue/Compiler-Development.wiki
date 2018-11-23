@@ -28,7 +28,7 @@
 
 ## Базовые учебники по общим вопросам компиляции
 
-[**K. Cooper. L Torczon. Engineering a Compiler. Second Edition**](file:///D:/downloads/Engineering_a_Compiler_2nd_edition_by_Cooper_and_Torczon.pdf)
+[**K. Cooper. L Torczon. Engineering a Compiler. Second Edition**](http://bank.engzenon.com/download/560e72f1-0a74-4507-8385-12aec0feb99b/Engineering_a_Compiler_2nd_edition_by_Cooper_and_Torczon.pdf)
 
 ## Книги, представляющие собой оригинальные работы на русском языке
 
