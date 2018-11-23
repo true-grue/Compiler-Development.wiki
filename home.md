@@ -38,7 +38,11 @@
 
 **R. Wilhelm and H. Seidl. Compiler Design: Virtual Machines**
 
-**Grune D. et al. Modern compiler design. – Springer Science & Business Media, 2012.**
+**D. Grune et al. Modern compiler design (2012)**
+
+**C. Fisher et al. Crafting A Compiler (2009)**
+
+[**W. Waite. G. Goos. Compiler Construction (1995)**](https://www.cs.cmu.edu/~aplatzer/course/Compilers/waitegoos.pdf)
 
 **Compilers: Principles, Techniques, and Tools. 2nd Edition**
 
