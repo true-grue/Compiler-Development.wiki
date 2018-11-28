@@ -31,8 +31,8 @@ def trans(ir):
       code.append("st[sp] = %d;" % val)
       code.append("sp += 1;")
     elif tag == "Op":
-        code.append("st[sp - 2] = st[sp - 2] %s st[sp - 1];" % val)
-        code.append("sp -= 1;")
+      code.append("st[sp - 2] = st[sp - 2] %s st[sp - 1];" % val)
+      code.append("sp -= 1;")
   return "\n".join(code)
 ```
 
@@ -73,8 +73,8 @@ def trans(ir):
       code.append("st[sp] = %d;" % val)
       code.append("sp += 1;")
     elif tag == "Op":
-        code.append("st[sp - 2] = st[sp - 2] %s st[sp - 1];" % val)
-        code.append("sp -= 1;")
+      code.append("st[sp - 2] = st[sp - 2] %s st[sp - 1];" % val)
+      code.append("sp -= 1;")
   return "\n".join(code)
 
 def rpn_to_c(source):
