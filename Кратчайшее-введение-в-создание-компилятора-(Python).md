@@ -54,7 +54,7 @@ sp -= 1;
 
 ```Python
 ST_SIZE = 100
-CCODE = r"""#include <stdio.h>
+C_CODE = r"""#include <stdio.h>
 int main(int argc, char** argv) {
 int st[%d], sp = 0;
 %s
@@ -78,7 +78,7 @@ def trans(ir):
   return "\n".join(code)
 
 def rpn_to_c(source):
-  return CCODE % (ST_SIZE, trans(scan(source)))
+  return C_CODE % (ST_SIZE, trans(scan(source)))
 
 print(rpn_to_c("2 2 +"))
 ```
