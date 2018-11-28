@@ -2,7 +2,7 @@
 
 # Начнем с лексического анализа
 
-```
+```Python
 def scan(source):
   tokens = source.split()
   return [("Push", int(x)) if x[0].isdigit() else ("Op", x) for x in tokens]
@@ -23,7 +23,7 @@ def scan(source):
 
 # Займемся трансляцией в Си
 
-```
+```Python
 def trans(ir):
   code = []
   for tag, val in ir:
@@ -53,7 +53,7 @@ sp -= 1;
 
 # Наш первый компилятор в готовом виде
 
-```
+```Python
 STACK_SIZE = 100
 CCODE = r"""#include <stdio.h>
 #define STACK_SIZE %d
