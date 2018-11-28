@@ -31,8 +31,8 @@ def trans(ir):
       code.append("st[sp] = %d;" % val)
       code.append("sp += 1;")
     elif tag == "Op":
-        code.append("st[sp - 2] = st[sp - 2] %s st[sp - 1];" % val);
-        code.append("sp -= 1;");
+        code.append("st[sp - 2] = st[sp - 2] %s st[sp - 1];" % val)
+        code.append("sp -= 1;")
   return "\n".join(code)
 ```
 
@@ -54,11 +54,10 @@ sp -= 1;
 # Наш первый компилятор в готовом виде
 
 ```Python
-STACK_SIZE = 100
+ST_SIZE = 100
 CCODE = r"""#include <stdio.h>
-#define STACK_SIZE %d
 int main(int argc, char** argv) {
-int st[STACK_SIZE], sp = 0;
+int st[%d], sp = 0;
 %s
 printf("%%d\n", st[sp - 1]);
 return 0;
@@ -75,12 +74,12 @@ def trans(ir):
       code.append("st[sp] = %d;" % val)
       code.append("sp += 1;")
     elif tag == "Op":
-        code.append("st[sp - 2] = st[sp - 2] %s st[sp - 1];" % val);
-        code.append("sp -= 1;");
+        code.append("st[sp - 2] = st[sp - 2] %s st[sp - 1];" % val)
+        code.append("sp -= 1;")
   return "\n".join(code)
 
 def rpn_to_c(source):
-  return CCODE % (STACK_SIZE, trans(scan(source)))
+  return CCODE % (ST_SIZE, trans(scan(source)))
 
 print(rpn_to_c("2 2 +"))
 ```
