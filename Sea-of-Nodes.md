@@ -6,7 +6,7 @@ IR SoN предложено Клиффом Кликом. Для начально
 
 SoN используется в:
 
-* Java HotSpot (первый коммерческий компилятор с использованием SoN, описан в [7])
+* [Java HotSpot](https://wiki.openjdk.java.net/display/HotSpot/C2+IR+Graph+and+Nodes) (первый коммерческий компилятор с использованием SoN, описан в [7])
 * [V8 TurboFan](https://v8.dev/docs/turbofan)
 * Graal [8]
 * Scala LMS [9]
