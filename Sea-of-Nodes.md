@@ -10,7 +10,7 @@ SoN используется в:
 * [V8 TurboFan](https://v8.dev/docs/turbofan)
 * Graal [8]
 * Scala LMS [9]
-* LibFirm [13]
+* [LibFirm](https://libfirm.github.io/) [13]
 
 Среди академических работ следует отметить анализ формальной семантики SoN [10], IR Thorin [11], использование SoN на этапе порождения кода [12].
 
