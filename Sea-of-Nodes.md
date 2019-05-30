@@ -10,6 +10,7 @@ SoN используется в:
 * [V8 TurboFan](https://v8.dev/docs/turbofan)
 * Graal [8]
 * Scala LMS [9]
+* LibFirm [13]
 
 Среди академических работ следует отметить анализ формальной семантики SoN [10], IR Thorin [11], использование SoN на этапе порождения кода [12].
 
@@ -27,3 +28,4 @@ SoN используется в:
 1. Demange D., Fernández de Retana Y., Pichardie D. Semantic reasoning about the sea of nodes //Proceedings of the 27th International Conference on Compiler Construction. – ACM, 2018. – С. 163-173.
 1. Leißa R., Köster M., Hack S. A graph-based higher-order intermediate representation //Proceedings of the 13th Annual IEEE/ACM International Symposium on Code Generation and Optimization. – IEEE Computer Society, 2015. – С. 202-212.
 1. Hjort Blindell G. Universal Instruction Selection : дис. – KTH Royal Institute of Technology, 2018.
+1. Braun M., Buchwald S., Zwinkau A. Firm-a graph-based intermediate representation. – KIT, Fakultät für Informatik, 2011.
