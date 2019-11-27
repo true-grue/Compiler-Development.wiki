@@ -6,7 +6,7 @@
 
 Аргументы базовых блоков используются в представлении SIL компилятора Swift [4]. Некоторые преимущества подхода без phi-функций указаны в документе, описывающем представление MLIR [5].
 
-В работе [6] имеется формализация данного подхода в контексте языка Haskell.
+В работе [6] имеется формализация данного подхода в контексте языка Haskell, а ее критику см. в работе [7].
 
 1. https://www.cs.purdue.edu/homes/suresh/papers/hosc08.pdf
 2. http://mlton.org/pipermail/mlton/2007-February/029597.html
@@ -14,3 +14,4 @@
 4. https://github.com/apple/swift/blob/master/docs/SIL.rst
 5. https://github.com/tensorflow/mlir/blob/master/g3doc/Rationale.md
 6. https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/compiling-without-continuations.pdf
+7. https://www.cs.purdue.edu/homes/rompf/papers/cong-icfp19.pdf
